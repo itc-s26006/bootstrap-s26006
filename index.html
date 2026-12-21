@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>わたしのおすすめスポット：瀬長島 ウミカジテラス</title>
+  <meta name="description" content="　瀬長島 ウミカジテラスを紹介します。地図・動画・お問い合わせフォームつき。">
+
+  <!-- ★⑥ OGP：SNS や LINE でシェアされた時のカード。URL は https:// から全部書く
+       「ユーザー名」を自分の GitHub のユーザー名に変える！ -->
+  <meta property="og:title" content="わたしのおすすめスポット：瀬長島 ウミカジテラス">
+  <meta property="og:description" content="瀬長島 ウミカジテラスを紹介します。地図・動画・お問い合わせフォームつき。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://itc-s26006.github.io/ch07/">
+  <meta property="og:image" content="https://itc-s26006.github.io/ch07/images/ogp.jpg">
+  <meta property="og:site_name" content="わたしのおすすめスポット">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ★① スポットの名前を、自分のおすすめの場所に変える（背景画像は ★⑦ で CSS から） -->
+  <header class="site-header">
+    <h1>わたしのおすすめスポット</h1>
+    <p>瀬長島 ウミカジテラス</p>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>どんな場所？</h2>
+      <p>沖縄本島から最も近い離島である瀬長島（せながじま）にあるアイランドリゾート施設です。周囲をぐるりとビーチに囲まれており、青い海と傾斜地に建ち並ぶ白い建物の様子はイタリアのアマルフィやギリシャのサントリーニ島を思わせるかのようです。</p>
+    </section>
+
+    <section>
+      <h2>場所と地図</h2>
+      <!-- PC では「表」と「地図」が横並び、スマホでは縦並び（CSS の @media） -->
+      <div class="location">
+        <table class="info">
+          <tr><th>住所</th><td>沖縄県豊見城市瀬長174-6 </td></tr>
+          <tr><th>アクセス</th><td>那覇空港から車やバスで約10〜20分</td></tr>
+          <tr><th>開園時間</th><td><a href="https://www.umikajiterrace.com/accessguide/">公式サイト</a>で確認</td></tr>
+        </table>
+        <!-- ★② Google マップ →「共有」→「地図を埋め込む」→「HTML をコピー」して、ここに貼る -->
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57297.15510330985!2d127.62584061153125!3d26.16177818803116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e5681e893b714d%3A0xa5360835fe2d83b8!2z54Cs6ZW35bO2IOOCpuODn-OCq-OCuOODhuODqeOCuQ!5e0!3m2!1sja!2sjp!4v1796645809418!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>動画で見る</h2>
+      <!-- ★③ YouTube →「共有」→「埋め込む」→「コピー」して、ここに貼る -->
+      <div class="video">
+        <iframe width="560" height="315" src="https://www.youtube.com/watch?v=RwSzHnQbZJk" title="瀬長島ウミカジテラス:沖縄旅行ガイド】47全店舗巡り完全攻略:徹底解説!! おすすめスポット&グルメ:全体像を把握okinawa japan Umikaji Terraceよなじいとあき【沖縄観光】" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="note">動画：瀬長島 ウミカジテラス</p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <!-- ★④ 03-form で作ったフォームを持ってきてOK -->
+          <form action="thanks.html" method="get">
+        <input type="text" name="username" >
+        <label for="name">お名前</label>
+        <input type="name"type="text" name="name" placeholder="例：大本真奈美" required>
+
+        <label for="email">メールアドレス</label>
+        <input id="email" type="email" name="email" placeholder="例：example@example.com" required>
+        
+        <label for="qusetion">ご質問内容</label>
+        <select id="question" name="qusetion">
+            <option value="item">商品の質問</option>
+            <option value="shop">お店について</option>
+            <option value="other">その他</option>
+        </select>
+
+        <label for="message">ご意見・ご質問</label>
+        <textarea id="message" name="message"></textarea>
+
+        <label class="check">
+            <input type="checkbox" name="agree" value="yes"required>個人情報の取り扱いに同意する
+        </label>
+
+
+        <button type="submit">送信 </button>
+    </form>
+
+      
+    <!-- ★⑤ mailto：押すとメールアプリが開く。example.com は「例」専用のドメインなので、実際には届かない -->
+      <p class="mail">メールでも受け付けています：<a class="btn" href="mailto:umikaji@example.com?subject=おすすめスポットについて">メールで問い合わせる</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>2026 わたしのおすすめスポット ／ 画像：公式サイトより引用</small>
+  </footer>
+</body>
+</html>
